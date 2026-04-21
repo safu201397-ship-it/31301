@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>同學會調查表</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="bg-animation"></div>
+
+    <main class="container">
+        <header class="hero">
+            <h1 class="title">Long Time No See! 🎉</h1>
+            <p class="subtitle">期待已久的同學會要來了，請大家填寫您的方便時間與屬意的餐廳，讓我們再次相聚！</p>
+        </header>
+
+        <div class="content-wrapper">
+            <!-- 問卷區塊 -->
+            <section class="glass-card form-section">
+                <h2><i class="fa-solid fa-clipboard-list"></i> 參加意願與偏好調查</h2>
+                <form id="surveyForm">
+                    <div class="form-group">
+                        <label for="name">姓名 <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="請輸入您的大名" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>方便的時間 (可複選) <span class="required">*</span></label>
+                        <div class="checkbox-group">
+                            <label class="custom-checkbox">
+                                <input type="checkbox" name="time" value="平日晚上">
+                                <span class="checkmark"></span>
+                                平日晚上
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" name="time" value="週末中午">
+                                <span class="checkmark"></span>
+                                週末中午
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" name="time" value="週末晚上">
+                                <span class="checkmark"></span>
+                                週末晚上
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" name="time" value="看大家，我都可以">
+                                <span class="checkmark"></span>
+                                只要是你們，我都配合
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>期望的餐廳類型 (可複選) <span class="required">*</span></label>
+                        <div class="checkbox-group">
+                            <label class="custom-checkbox">
+                                <input type="checkbox" name="food" value="火鍋">
+                                <span class="checkmark"></span>
+                                暖胃火鍋
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" name="food" value="燒肉">
+                                <span class="checkmark"></span>
+                                歡樂燒肉
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" name="food" value="吃到飽">
+                                <span class="checkmark"></span>
+                                澎湃吃到飽
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" name="food" value="居酒屋/熱炒">
+                                <span class="checkmark"></span>
+                                居酒屋/熱炒 (配點小酒)
+                            </label>
+                            <label class="custom-checkbox">
+                                <input type="checkbox" name="food" value="義式料理">
+                                <span class="checkmark"></span>
+                                氣氛義大利麵/披薩
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>預算範圍</label>
+                        <div class="radio-group">
+                            <label class="custom-radio">
+                                <input type="radio" name="budget" value="500以內" required>
+                                <span class="radiomark"></span>
+                                500元 以內
+                            </label>
+                            <label class="custom-radio">
+                                <input type="radio" name="budget" value="500-1000">
+                                <span class="radiomark"></span>
+                                500 ~ 1,000元
+                            </label>
+                            <label class="custom-radio">
+                                <input type="radio" name="budget" value="1000-1500">
+                                <span class="radiomark"></span>
+                                1,000 ~ 1,500元
+                            </label>
+                            <label class="custom-radio">
+                                <input type="radio" name="budget" value="無預算上限">
+                                <span class="radiomark"></span>
+                                無上限，好吃最重要
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comments">其他想說的話或是推薦的餐廳？</label>
+                        <textarea id="comments" name="comments" rows="3"
+                            placeholder="有什麼特別想吃的，或是想對主辦人說的話都可以寫在這裡哦！"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        送出問卷 <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </section>
+
+            <!-- QR Code 區塊 -->
+            <section class="glass-card qr-section">
+                <h2><i class="fa-brands fa-line" style="color: #06C755;"></i> 加入 LINE 群組</h2>
+                <p>別忘了掃描下方條碼加入我們的同學會專屬群組，才不會錯過最新通知喔！</p>
+
+                <div class="qr-container">
+                    <div class="qr-frame">
+                        <!-- 可以替換成真實的 LINE QR code 圖片 -->
+                        <img src="line.jpg" alt="LINE 群組 QR Code" class="qr-image">
+                        <div class="qr-glow"></div>
+                    </div>
+                </div>
+
+                <a href="https://line.me/R/ti/g/c3Yx9RrRSd" class="line-btn"
+                    onclick="alert('在手機上可以設定連結直接開啟 LINE App!')">
+                    <i class="fa-brands fa-line"></i> 點擊直接加入群組
+                </a>
+            </section>
+        </div>
+    </main>
+
+    <!-- 成功提交的彈出視窗 -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="success-icon">
+                <i class="fa-solid fa-check-circle"></i>
+            </div>
+            <h2>感謝填寫！</h2>
+            <p>您的回覆已成功送出，我們會盡快統整結果並在 LINE 群組公佈喔！</p>
+            <button class="close-btn" onclick="closeModal()">關閉</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
